@@ -8,8 +8,8 @@
   "region_url": "https://www.trockenheit.admin.ch/de/regionen/66-buendner-suedtaeler/aktuelle-lage",
   "region_url_cdi": "https://www.trockenheit.admin.ch/de/regionen/66-buendner-suedtaeler/aktuelle-lage#index",
   "measured_at": "2026-10-26",
-  "generated_at": "2026-12-06T16:03:20.172571+00:00",
-  "data_age_days": 41,
+  "generated_at": "2026-12-07T20:24:59.057939+00:00",
+  "data_age_days": 42,
   "cdi": 2,
   "cdi_label_de": "Leicht trocken",
   "cdi_noun_de": "Leichte Trockenheit",
@@ -25,7 +25,7 @@
   "trend_label_de": "Verschlechterung erwartet",
   "trend_arrow": "↑",
   "forecast_cdi_p50": 3,
-  "forecast_valid_at": "2026-11-30",
+  "forecast_valid_at": "2026-12-07",
   "forecast_summary_de": "Eine leichte Verschlechterung wird erwartet (Stufe 2 nach 3).",
   "indicators": {
     "precip": {
